@@ -1,9 +1,6 @@
----
-title: Shelbeely
----
-<!-- 🌸 Shelbee Johnson / Shelbeely GitHub Profile README (All‑Time Stats) -->
+<!-- 🌸 Shelbee Johnson / Shelbeely GitHub Profile README -->
 
-<h1 align="center">✨ Hi, I’m Shelbee Johnson ✨</h1>
+<h1 align="center">✨ Hi, I'm Shelbee Johnson ✨</h1>
 <h3 align="center">Trans femme web developer | she/her | building queer tech magic 🏳️‍⚧️💻</h3>
 
 <p align="center">
@@ -24,7 +21,7 @@ title: Shelbeely
 ---
 
 ### 🪄 About Me
-I’m **Shelbee**, a web developer carving my path in full‑stack dev.  
+I'm **Shelbee**, a web developer carving my path in full‑stack dev.  
 AI is my newest hyper‑fixation — still testing the waters but completely hooked.  
 
 **Toolbox right now**
@@ -37,9 +34,12 @@ Forever curious, eternally tinkering 💖
 
 ---
 
-### 📊 GitHub Metrics (all‑time, includes private contributions if enabled)
+### 📊 GitHub Stats
+
 <p align="center">
-  <img src="https://github.com/Shelbeely/Shelbeely/blob/main/github-metrics.svg" alt="GitHub Metrics"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Shelbeely&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shelbeely&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165"/>
 </p>
 
 ---
@@ -51,19 +51,4 @@ Forever curious, eternally tinkering 💖
 
 ---
 
-<p align="center"><i>“Soft tech for hard times.” — Shelbee</i></p>
-🏙️ 3D Skyline
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Shelbeely/Shelbeely/main/assets/skyline.webp" width="80%" alt="GitHub Skyline Preview"/>
-</p>
-
----
-
-### 🌈 Profile Views
-<p align="center">
-  <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FShelbeely%2FShelbeely&count_bg=%23ff80bf&title_bg=%23333&icon=github.svg&title=Profile%20views%20since%202025&edge_flat=true"/>
-</p>
-
----
-
-<p align="center"><i>“Soft tech for hard times.” — Shelbee</i></p>
+<p align="center"><i>"Soft tech for hard times." — Shelbee</i></p>
